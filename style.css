@@ -1,0 +1,306 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+/* HEADER */
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#111;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 8%;
+    z-index:1000;
+    box-shadow:0 5px 10px rgba(0,0,0,.3);
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.logo img{
+    width:55px;
+}
+
+.logo h2{
+    color:#fff;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    position:relative;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    display:block;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ff3b00;
+}
+
+/* DROPDOWN */
+
+.dropdown-menu{
+    display:none;
+    position:absolute;
+    background:#1f1f1f;
+    width:220px;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.dropdown:hover .dropdown-menu{
+    display:block;
+}
+
+.dropdown-menu li a{
+    padding:12px;
+}
+
+.dropdown-menu li a:hover{
+    background:#ff3b00;
+    color:white;
+}
+
+/* HERO */
+
+.hero{
+    margin-top:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:70px 8%;
+    background:linear-gradient(to right,#111,#500000);
+    color:white;
+}
+
+.hero-text{
+    width:50%;
+}
+
+.hero-text h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:22px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    background:#ff3b00;
+    color:white;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ff6b00;
+    transform:scale(1.05);
+}
+
+.hero-image{
+    width:45%;
+    text-align:center;
+}
+
+.hero-image img{
+    width:90%;
+    animation:naikTurun 3s infinite;
+}
+
+@keyframes naikTurun{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-15px);}
+    100%{transform:translateY(0);}
+}
+
+/* MENU */
+
+.menu{
+    padding:80px 8%;
+}
+
+.menu h2{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:40px;
+}
+
+.menu-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px;
+}
+
+.card p{
+    color:red;
+    font-size:22px;
+    font-weight:bold;
+    margin:15px;
+}
+
+/* KEUNGGULAN */
+
+.keunggulan{
+    background:#f6f6f6;
+    padding:80px 8%;
+}
+
+.keunggulan h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.box{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.item{
+    width:260px;
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.item i{
+    font-size:45px;
+    color:#ff3b00;
+    margin-bottom:15px;
+}
+
+/* TENTANG */
+
+#tentang{
+    padding:80px 8%;
+    text-align:center;
+}
+
+#tentang h2{
+    margin-bottom:20px;
+}
+
+#tentang p{
+    max-width:800px;
+    margin:auto;
+    line-height:30px;
+}
+
+/* KONTAK */
+
+#kontak{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:60px 8%;
+}
+
+#kontak h2{
+    margin-bottom:20px;
+}
+
+#kontak p{
+    margin:10px 0;
+}
+
+/* FOOTER */
+
+footer{
+    background:black;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero-text{
+    width:100%;
+}
+
+.hero-image{
+    width:100%;
+    margin-top:30px;
+}
+
+.hero-text h1{
+    font-size:40px;
+}
+
+.box{
+    flex-direction:column;
+    align-items:center;
+}
+
+}
+
+#kontak i{
+    color:#E1306C;
+    font-size:20px;
+    margin-right:8px;
+}
